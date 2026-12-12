@@ -1,0 +1,13 @@
+{
+  "name": "subq-harness-website",
+  "version": "1.0.0",
+  "description": "SubQ Harness website with Vercel Analytics",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Open index.html in your browser'",
+    "build": "echo 'No build step required for static site'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
